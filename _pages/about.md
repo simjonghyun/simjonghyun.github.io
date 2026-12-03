@@ -17,7 +17,5 @@ redirect_from:
 <a class="research-highlight__more" href="{{ '/publication/2026-dai' | relative_url }}" aria-label="Read more about Dominant Arm Identification">More <span aria-hidden="true">→</span></a>
 </div>
 
-<p class="research-highlights__intro">Standard best-arm identification ranks arms by mean reward. We introduce the <strong>dominance score</strong>, which compares arms’ reward distributions across different regions of the reward space.</p>
-
 {% include dai-slides.html carousel=true %}
 </section>

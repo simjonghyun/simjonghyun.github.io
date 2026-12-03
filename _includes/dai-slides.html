@@ -1,10 +1,12 @@
-{% assign slide_descriptions = "Motivations for ranking arms by their probability of beating every other arm|Problem formulation comparing best-arm identification by mean reward with identification by dominance score|Proposed estimation procedure using exploration, recycling, mixing, and doubly robust estimation|Confidence bounds, elimination rule, and sample complexity for dominant arm identification|Numerical experiments comparing DRDSE and the average estimator in Gaussian and biomedical simulations" | split: "|" %}
+{% assign slide_descriptions = "Three-arm example showing what a win rate leaves out|Dominance score definition and illustration of realized reward competitiveness|Estimating the dominance score from bandit feedback using exploration, recycling, mixing, and doubly robust correction|CDF and dominance-score convergence, sample complexity lower and upper bounds|Sample complexity in Gaussian and biomedical simulations" | split: "|" %}
 {% if include.carousel %}
 <div class="research-slide-gallery" data-slide-gallery>
   <div class="research-slide-gallery__track" data-slide-track tabindex="0" role="region" aria-label="Dominant Arm Identification slides">
 {% endif %}
 {% for description in slide_descriptions %}
   {% assign slide_path = '/images/research/dai-contact-0' | append: forloop.index | append: '.png' | relative_url %}
+  {% assign slide_version = site.time | date: '%s' %}
+  {% assign slide_path = slide_path | append: '?v=' | append: slide_version %}
   <figure class="research-presentation__slide">
     <a href="{{ slide_path }}" target="_blank" rel="noopener" aria-label="Open slide {{ forloop.index }} at full size: {{ description | escape }}">
       <img src="{{ slide_path }}" width="1600" height="861"{% unless forloop.first %} loading="lazy"{% endunless %} alt="{{ description | escape }}">

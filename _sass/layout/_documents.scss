@@ -29,6 +29,29 @@
   }
 }
 
+.document-video {
+  margin: 0 auto 2rem;
+  max-width: 100%;
+}
+
+.document-video__player {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 200px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: $border-radius;
+  background: #000;
+}
+
+.page__content .document-video__link {
+  margin: 0.6rem 0 0;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
 .document-body {
   font-family: $global-font-family;
   font-size: 1.125rem;

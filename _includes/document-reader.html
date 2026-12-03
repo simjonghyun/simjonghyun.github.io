@@ -16,6 +16,22 @@
     {% endif %}
   </div>
 
+  {% if include.youtube_id %}
+    <section class="document-video" aria-label="Diversity video">
+      <iframe
+        class="document-video__player"
+        src="https://www.youtube-nocookie.com/embed/{{ include.youtube_id | escape }}"
+        title="Diversity Statement video"
+        width="640"
+        height="360"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+      <p class="document-video__link"><a href="https://youtu.be/{{ include.youtube_id | escape }}" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </section>
+  {% endif %}
+
   <div class="document-body">
     {% if include.slug == 'sop' %}
       {% include generated/sop.html %}
