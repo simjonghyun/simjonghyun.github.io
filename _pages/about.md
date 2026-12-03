@@ -14,7 +14,7 @@ redirect_from:
 <section class="research-highlights" aria-labelledby="research-highlights-title">
 <div class="research-highlights__heading">
 <h2 id="research-highlights-title">Research Highlights – Dominant Arm Identification</h2>
-<a class="research-highlight__more" href="{{ '/publication/2026-dai' | relative_url }}" aria-label="Read more about Dominant Arm Identification">More <span aria-hidden="true">→</span></a>
+<a class="research-highlight__more" href="{{ '/publications/' | relative_url }}" aria-label="Read more about Dominant Arm Identification">More <span aria-hidden="true">→</span></a>
 </div>
 
 {% include dai-slides.html carousel=true %}
